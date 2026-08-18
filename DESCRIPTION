@@ -12,12 +12,11 @@ Description: Integrates the 13C nuclear magnetic resonance (NMR) spectra using d
 URL: https://github.com/LuisCol8/SOMnmR/
 Encoding: UTF-8
 LazyData: true
-Imports: pracma, minpack.lm, quadprog, IntervalSurgeon, dplyr, ggplot2, rlang
+Imports: pracma, minpack.lm, quadprog, IntervalSurgeon, dplyr, ggplot2, rlang, data.table
 Depends: 
-    data.table,
     R (>= 2.10)
-RoxygenNote: 7.3.1
 Suggests: 
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
 License: MIT + file LICENSE
+Config/roxygen2/version: 8.0.0
